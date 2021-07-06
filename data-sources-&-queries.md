@@ -8,7 +8,8 @@ The interesting objects and connections in this graph that we chose for the VIVO
 - or query one connection and the linked objects via organizationPlusPeople or personPlusPublications 
 - or query organizationPlusPeoplePlusPublications altogether
 
-<br />
+[[images/sources/DC.png]]
+
 
 ### ORCID
 While ORCID is 100% included in Datacite Commons, querying ORCID directly allows to specify the connections used to link an organization and its affiliated people as well as a person and their works.
@@ -17,7 +18,8 @@ While ORCID is 100% included in Datacite Commons, querying ORCID directly allows
 - personPlusWorks
 - currentEmployeesPlusWorks
 
-<br />
+[[images/sources/ORCID.png]]
+
 
 ### Research Organization Registry (ROR)
 While ROR is 100% included in Datacite Commons, in April of 2021 they announced a new relationship attribute in their metadata schema, which links different organizations. One type of relationship available is the child-parent-relationship that can be used to import an organization 
@@ -26,3 +28,5 @@ and the complete hierarchy of sub-organiations below it. This property is not ye
 **Available queries for ROR:**
 * organization
 * organizationPlusChildren
+
+[[images/sources/ROR.png]]
