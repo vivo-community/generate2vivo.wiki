@@ -5,6 +5,8 @@ and maps them to the VIVO ontology using [sparql-generate](https://ci.mines-stet
 The resulting RDF data can be exported to a VIVO instance directly or it can be returned in JSON-LD.
 
 ### Features
+[[images/generate2vivo.png]]
+
 Starting point was the sparql-generate library that we use as an engine for our transformations, which are 
 defined in different GENERATE queries. \
 Notice that code and queries are separate, this allows users 
