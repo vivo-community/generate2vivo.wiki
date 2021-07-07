@@ -11,3 +11,6 @@ generate2vivo comes with a minimal user interface (a so called swagger-ui), wher
 
 3. and execute it by clicking "Try it out" and then providing the required input parameter\
 [[images/gui/execute.png]]
+
+
+Depending on your setup the data will be available in your VIVO instance or displayed in the user interface in format JSON-LD.
