@@ -13,7 +13,7 @@ Notice that code and queries are separate, this allows users
 * to write or change queries without going into the code 
 * to reuse queries (meaning you can dump the code and only use the queries for example with the command line 
 tool provided on the sparql-generate website)
-* to reuse code (meaning you can dump the queries if the datasources are not interesting for you and use only the code with your own queries)
+* to reuse code (meaning you can dump the queries if the data sources are not interesting for you and use only the code with your own queries)
 
 </br>
 
