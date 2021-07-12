@@ -1,3 +1,11 @@
+The dev guide contains some resources specifically for developers, e.g. how to add a data source or query, how to put variables from code into the query.
+
+- [Extensible](#extensible)
+  + [Remove a data source](#remove-a-data-source)
+  + [Add a data source](#add-a-data-source)
+- [Query structure](#query-structure)
+- [Input variables as query bindings](#input-variables-as-query-bindings)
+
 ### Extensible
 The software is easily extensible. 
 
@@ -22,3 +30,7 @@ Queries from a data source are typically divided into three steps: source, extra
 This structure has the following advantages:
 * sometimes a source query can be skipped, if the data was already loaded by a previous query
 * all RDF statements for VIVO are in a central folder and can be reused
+
+
+### Input variables as query bindings
+To transfer input variables from a HTTP request / Java code into one of the queries, use the `input` parameter required by `responseService.buildResponse(queryid, input)`. `input` is a Map (=set of key-value-pairs). Every key-value-pair will be available in your query as a binding, where `?key` will contain the `value`.  
