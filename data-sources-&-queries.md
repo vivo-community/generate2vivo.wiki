@@ -29,7 +29,8 @@ The PID graph is queried via its [GraphQL API](https://api.datacite.org/graphql)
   * _affiliation_ is a broad category : organization can be listed in person's ORCID profile under employment, education & qualifications, membership & service, invited positions & distinctions 
 ([ORCID:working-with-organization-identifiers](https://info.orcid.org/documentation/integration-guide/working-with-organization-identifiers/))
   * there is no time limit on _affiliation_ (even people who worked/studied/etc at the organization 5 years ago will be listed in the results
-  * _it is not possible to filter affiliated people for current employees only, see explanations at https://www.pidforum.org/t/employment-field-always-empty-when-using-connection/1571_
+    * → _it is not possible to filter affiliated people for current employees only, see explanations at https://www.pidforum.org/t/employment-field-always-empty-when-using-connection/1571_
+    * → _between organization and person a "Position" will be generated to connect them with role="Unknown" since the role title can not be determined (or if they are connected via employment at all)_
 
 * person - publication:
   * connection is made via `creator` field in publication's metadata, only if `nameIdentifier` contains ORCID id
@@ -53,7 +54,8 @@ While [ORCID](https://orcid.org/) is 100% included in Datacite Commons, querying
   * connected via ORCID _affiliation_: queries ORCID API with organization's grid-id and Ringgold-id to get affiliated people
     ([ORCID:how-do-i-find-orcid-record-holders-at-my-institution](https://info.orcid.org/faq/how-do-i-find-orcid-record-holders-at-my-institution/))
   * after getting all _affiliated_ people, we go through each ORCID, query the profile and filter only people who have the grid-id or Ringgold-id in their employment section + end-date of the employment is empty (=current employees)
-  * please note: since ORCID does not contain organizational data, there will be only an organization placeholder with name and ROR-id generated (organization data can be completed by querying ROR organization before or afterwards)
+    * → _please note: since ORCID does not contain organizational data, there will be only an organization placeholder with name and ROR-id generated (organization data can be completed by querying ROR organization before or afterwards)_
+    * → _a person will be connected to the organization via a "Position" with the role title taken from the ORCID employment field_
 
 * person - publication:
   * all works listed in the ORCID profile independent of who issued the DOI.
