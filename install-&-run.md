@@ -1,3 +1,5 @@
+You may run generate2vivo directly on your machine, via docker or alternatively execute only the queries using the sparql-generate command line tool.
+
 ### Installation
 1. Clone the repository to a local folder using `git clone https://github.com/vivo-community/generate2vivo.git`
 2. Change into the folder where the repository has been cloned. 
