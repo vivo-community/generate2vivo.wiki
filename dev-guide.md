@@ -17,7 +17,7 @@ Follow the steps to add a new data source:
 
 * add a new folder named after your data source under `src/main/resources/sparqlg`.
 * for every query add a folder and include a `sparql-generate-conf.json` (its structure is described on the [SPARQL-Generate website](https://ci.mines-stetienne.fr/sparql-generate/language-cli.html)).
-* add a controller in `eu.tib.controller` that retrieves your input and calls your query like `responseService.buildResponse(queryid, input)`
+* add a controller in `eu.tib.controller` that retrieves your input and calls your query like `wrService.execute(queryid, input)`
   * `queryid` contains the path to your `sparql-generate-conf.json` within the resources folder.
   * `input` is a Map where you put your input values. Every key-value-pair will be available in your query as a binding, where `?key` will be replaced with `value`.  
 .
@@ -33,4 +33,4 @@ This structure has the following advantages:
 
 
 ### Input variables as query bindings
-To transfer input variables from a HTTP request / Java code into one of the queries, use the `input` parameter required by `responseService.buildResponse(queryid, input)`. `input` is a Map (=set of key-value-pairs). Every key-value-pair will be available in your query as a binding, where `?key` will contain the `value`.  
+To transfer input variables from a HTTP request / Java code into one of the queries, use the `input` parameter required by `wrService.execute(queryid, input)`. `input` is a Map (=set of key-value-pairs). Every key-value-pair will be available in your query as a binding, where `?key` will contain the `value`.  
