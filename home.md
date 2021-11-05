@@ -1,6 +1,6 @@
 ## generate2vivo
 generate2vivo is an extensible Data Ingest Tool for the open source software VIVO. 
-It currently queries metadata from [Datacite Commons](https://commons.datacite.org/), [ROR](https://ror.org/) and [ORCID](https://orcid.org/)
+It currently queries metadata from [Datacite Commons](https://commons.datacite.org/), [Crossref](https://www.crossref.org/), [ROR](https://ror.org/) and [ORCID](https://orcid.org/)
 and maps them to the VIVO ontology using [sparql-generate](https://ci.mines-stetienne.fr/sparql-generate/index.html).
 The resulting RDF data can be exported to a VIVO instance directly or it can be returned in JSON-LD.
 
