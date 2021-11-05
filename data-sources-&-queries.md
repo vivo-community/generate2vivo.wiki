@@ -9,6 +9,8 @@ generate2vivo currently includes queries for metadata from Datacite Commons, ORC
   + [Connections](#available-queries-for-orcid)
 - [ROR](#ror)
   + [Available queries](#available-queries-for-ror)
+- [CrossRef](#crossref)
+  + [Available queries](#available-queries-for-crossref)
 
 
 ## Datacite Commons
@@ -72,3 +74,13 @@ While [ROR](https://ror.org/) is 100% included in Datacite Commons, in April of 
 * organizationPlusChildren
 
 [[images/sources/ROR.png]]
+
+
+***
+
+## Crossref
+For Crossref there are two queries available: one where you enter a DOI and get the available metadata for a published work and another one where you enter an ORCID and get all available works where the ORCID is listed in the work's author section.
+
+### Available queries for Crossref:
+* personPlusWorks
+* work
